@@ -29,7 +29,7 @@ export const FONTS: { id: string; name: string; css: string; faces?: Record<numb
   { id: 'nanumg', name: '나눔고딕', css: '"Nanum Gothic"' },
   { id: 'nanumm', name: '나눔명조', css: '"Nanum Myeongjo"' },
   { id: 'pen', name: '나눔손글씨 펜', css: '"Nanum Pen Script"' },
-  { id: 'blackhan', name: '블랙한산스', css: '"Black Han Sans"' },
+  { id: 'blackhan', name: '블랙한산스 (검은 고딕)', css: '"Black Han Sans"' },
   { id: 'jua', name: '주아', css: '"Jua"' },
   { id: 'dohyeon', name: '도현', css: '"Do Hyeon"' },
   { id: 'score', name: '에스코어 드림', css: '"S-CoreDream-6Bold"', faces: { 400: 'S-CoreDream-4Regular', 500: 'S-CoreDream-5Medium', 700: 'S-CoreDream-6Bold', 900: 'S-CoreDream-9Black' } },
